@@ -2,7 +2,7 @@
 
 ## 📊 Marketing Campaign Exploratory Data Analysis
 
-This project was completed as part of the **SkillCraft Technology Data Science Internship**.
+This project was completed as part of the **SkillCraft Technology DA Internship**.
 
 The objective of this task was to perform **Exploratory Data Analysis (EDA)** on a marketing campaign dataset and identify actionable business insights.
 
