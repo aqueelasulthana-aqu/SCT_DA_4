@@ -1,0 +1,70 @@
+# Business Insights Report — Marketing Campaign EDA
+
+**Project:** SkillCraft Technology — Data Science Internship  
+**Dataset:** Marketing Campaign Dataset | **Campaigns Analyzed:** 1,000
+
+---
+
+## Executive Summary
+
+An Exploratory Data Analysis (EDA) was performed on 1,000 marketing campaigns to identify which channels and campaign strategies generate the strongest business returns. The analysis focused on **ROI, conversion rate, revenue, budget allocation, campaign type, and target audience**.
+
+The findings indicate that **Referral and Paid channels should receive greater incremental investment**, while Promotion should be optimized and Organic should be maintained due to its strong revenue-to-budget efficiency.
+
+---
+
+## Key Performance Insights
+
+| Area | Best Performer | Result |
+|---|---|---:|
+| **Marketing Channel — ROI** | Referral | **55.28%** |
+| **Marketing Channel — Conversion** | Paid | **55.47%** |
+| **Campaign Type — ROI** | Social Media | **55.15%** |
+| **Campaign Type — Conversion** | Webinar | **55.55%** |
+| **Target Audience — ROI** | B2B | **54.36%** |
+| **Target Audience — Conversion** | B2B | **55.17%** |
+| **Best Channel + Type ROI** | Referral + Social Media | **60.17%** |
+| **Best Channel + Type Conversion** | Paid + Webinar | **60.43%** |
+
+### Channel-Level Findings
+
+- **Referral** recorded the highest average ROI (**55.28%**), making it the strongest channel for return.
+- **Paid** recorded the highest average conversion rate (**55.47%**) and also showed strong performance among B2B campaigns.
+- **Promotion** generated the highest total revenue (**136.18M**) but consumed the largest budget share (**27.24%**), indicating an opportunity to improve efficiency.
+- **Organic** recorded the lowest average ROI (**51.85%**) but had the highest revenue-to-budget ratio (**11.04**), so it should not be cut solely on ROI.
+
+### Audience & Campaign Insights
+
+B2B campaigns outperformed B2C campaigns, achieving **54.36% average ROI** compared with **52.92%** for B2C.
+
+Social Media was the strongest campaign type by ROI (**55.15%**), while Webinars achieved the highest conversion rate (**55.55%**).
+
+The strongest channel/type combination was **Referral + Social Media (60.17% ROI)**. **Paid + Webinar** produced the highest conversion rate among channel/type combinations (**60.43%**).
+
+---
+
+## Recommended Budget Strategy
+
+| Channel | Current Share | Recommended Share | Action |
+|---|---:|---:|---|
+| **Referral** | 24.45% | **27%** | ↑ Increase / Prioritize |
+| **Paid** | 23.98% | **27%** | ↑ Increase / Prioritize |
+| **Promotion** | 27.24% | **24%** | → Optimize |
+| **Organic** | 24.34% | **22%** | → Maintain & Monitor |
+| **Total** | **100%** | **100%** | |
+
+### Management Recommendation
+
+**Prioritize incremental budget for Referral and Paid**, particularly high-performing Referral + Social Media and Paid + B2B/Webinar campaigns. Maintain Promotion while improving its efficiency, and continue Organic investment while monitoring its strong revenue-to-budget performance.
+
+Budget changes should be implemented gradually and evaluated using ROI, conversion rate, revenue, and budget efficiency.
+
+---
+
+## Conclusion
+
+The EDA shows that marketing performance varies significantly across channels, campaign types, and audiences. **Referral offers the strongest ROI, Paid offers the strongest conversion performance, Social Media is the strongest campaign type by ROI, and B2B is the strongest target segment.**
+
+The recommended strategy is therefore to **increase Referral and Paid investment, optimize Promotion, and maintain Organic**, using controlled budget experiments rather than making large immediate changes.
+
+> **Business Decision:** Shift incremental marketing budget toward the highest-performing channels and segments while continuously measuring ROI and conversion efficiency.
